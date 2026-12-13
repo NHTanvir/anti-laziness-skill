@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx --no-install antilazy scan --fail-on high --format text 1>&2 || exit 2"
+          }
+        ]
+      }
+    ]
+  }
+}
