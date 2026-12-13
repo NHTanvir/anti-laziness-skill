@@ -1,0 +1,12 @@
+diff --git a/src/a.ts b/src/a.ts
+--- a/src/a.ts
++++ b/src/a.ts
+@@ -1,0 +2,2 @@
++// @ts-ignore
++/* eslint-disable no-unused-vars */
+diff --git a/src/b.py b/src/b.py
+--- a/src/b.py
++++ b/src/b.py
+@@ -1,0 +2,2 @@
++x = load()  # type: ignore
++import os  # noqa

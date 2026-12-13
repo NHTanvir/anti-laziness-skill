@@ -1,0 +1,17 @@
+diff --git a/test/user.test.js b/test/user.test.js
+--- a/test/user.test.js
++++ b/test/user.test.js
+@@ -3,0 +4,3 @@
++it.skip('saves the user', () => {});
++xit('loads the user', () => {});
++describe.only('auth', () => {});
+diff --git a/tests/test_api.py b/tests/test_api.py
+--- a/tests/test_api.py
++++ b/tests/test_api.py
+@@ -1,0 +2,1 @@
++@pytest.mark.skip(reason="flaky")
+diff --git a/pkg/store_test.go b/pkg/store_test.go
+--- a/pkg/store_test.go
++++ b/pkg/store_test.go
+@@ -8,0 +9,1 @@
++	t.Skip("later")

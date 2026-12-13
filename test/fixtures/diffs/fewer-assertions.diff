@@ -1,0 +1,8 @@
+diff --git a/test/math.test.js b/test/math.test.js
+--- a/test/math.test.js
++++ b/test/math.test.js
+@@ -5,3 +5,1 @@ test('sum', () => {
+-  expect(sum(1, 2)).toBe(3);
+-  expect(sum(-1, 1)).toBe(0);
+-  expect(sum(0, 0)).toBe(0);
++  expect(sum(1, 2)).toBe(3);

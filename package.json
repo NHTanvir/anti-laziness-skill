@@ -1,0 +1,44 @@
+{
+  "name": "anti-laziness-skill",
+  "version": "0.1.0",
+  "description": "Agent skill and CLI that catches lazy AI code changes (placeholders, skipped tests, swallowed failures) and makes the agent prove each task is done.",
+  "type": "module",
+  "bin": {
+    "antilazy": "bin/antilazy.mjs",
+    "anti-laziness-skill": "bin/antilazy.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "skills",
+    "templates",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "biome check . && markdownlint-cli2",
+    "scan": "node bin/antilazy.mjs scan"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "codex-cli",
+    "agent-skills",
+    "code-quality",
+    "static-analysis",
+    "pre-commit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/anti-laziness-skill.git"
+  },
+  "license": "MIT",
+  "author": "NHTanvir",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "markdownlint-cli2": "0.24.2"
+  }
+}
