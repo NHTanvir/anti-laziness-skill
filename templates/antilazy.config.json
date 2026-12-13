@@ -1,0 +1,6 @@
+{
+  "allow": ["npm test", "npx vitest run", "pytest", "go test ./..."],
+  "maxFixRounds": 3,
+  "failOn": "high",
+  "ignore": []
+}
