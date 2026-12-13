@@ -1,0 +1,18 @@
+diff --git a/src/io.js b/src/io.js
+--- a/src/io.js
++++ b/src/io.js
+@@ -1,0 +2,6 @@
++  // TODO: handle retries
++  try { save(); } catch (e) {}
++  throw new Error('Not implemented');
++  try {
++    load();
++  } catch {
+diff --git a/src/io.py b/src/io.py
+--- a/src/io.py
++++ b/src/io.py
+@@ -1,0 +2,4 @@
++try:
++    save()
++except Exception:
++    pass

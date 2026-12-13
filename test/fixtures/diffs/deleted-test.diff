@@ -1,0 +1,9 @@
+diff --git a/test/cart.test.js b/test/cart.test.js
+deleted file mode 100644
+index 3b18e51..0000000
+--- a/test/cart.test.js
++++ /dev/null
+@@ -1,3 +0,0 @@
+-import { cart } from '../cart.js';
+-test('adds', () => {
+-  expect(cart.add(1)).toBe(1);

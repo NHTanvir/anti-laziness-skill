@@ -1,0 +1,23 @@
+diff --git a/src/sum.js b/src/sum.js
+--- a/src/sum.js
++++ b/src/sum.js
+@@ -1,3 +1,6 @@
+-export const sum = (a, b) => a + b;
++// Adds two finite numbers; throws on NaN.
++export function sum(a, b) {
++  if (Number.isNaN(a) || Number.isNaN(b)) throw new TypeError('NaN');
++  return a + b;
++}
+diff --git a/test/sum.test.js b/test/sum.test.js
+--- a/test/sum.test.js
++++ b/test/sum.test.js
+@@ -4,0 +5,2 @@ test('sum', () => {
++  expect(sum(2, 2)).toBe(4);
++  expect(() => sum(NaN, 1)).toThrow();
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -1,0 +2,1 @@
++The rest of the code remains the same, says the AI. TODO: never.
+diff --git a/logo.png b/logo.png
+Binary files a/logo.png and b/logo.png differ

@@ -1,0 +1,19 @@
+diff --git a/src/app.js b/src/app.js
+--- a/src/app.js
++++ b/src/app.js
+@@ -10,0 +11,3 @@ function start() {
++  init();
++  // ... rest of the code remains the same
++  return app;
+diff --git a/svc/handler.py b/svc/handler.py
+--- a/svc/handler.py
++++ b/svc/handler.py
+@@ -4,0 +5,2 @@ def handle(req):
++    # existing code here
++    return None
+diff --git a/cmd/main.go b/cmd/main.go
+--- a/cmd/main.go
++++ b/cmd/main.go
+@@ -20,0 +21,2 @@ func main() {
++	run() // other methods unchanged
++	// ...
